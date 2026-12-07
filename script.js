@@ -1,5 +1,10 @@
 (() => {
   const header = document.querySelector('.site-header');
+  const heroSlides = [...document.querySelectorAll('.hero-image')];
+  const heroSlideCount = document.querySelector('.hero-slide-count');
+  const heroSlidePrevious = document.querySelector('.hero-slide-previous');
+  const heroSlideToggle = document.querySelector('.hero-slide-toggle');
+  const heroSlideNext = document.querySelector('.hero-slide-next');
   const mobileToggle = document.querySelector('.mobile-menu-toggle');
   const mobileNavigation = document.querySelector('.mobile-navigation');
   const productGrid = document.querySelector('.product-grid');
@@ -15,6 +20,39 @@
   const productDetailContact = document.querySelector('#product-detail-contact');
   const productDetailCartAction = document.querySelector('#product-detail-cart-action');
   const filterButtons = [...document.querySelectorAll('.filter-button')];
+
+  if (heroSlides.length > 1) {
+    let activeSlide = 0;
+    let slideTimer = null;
+    let isPlaying = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const showSlide = (index) => {
+      heroSlides[activeSlide].classList.remove('is-active');
+      heroSlides[activeSlide].setAttribute('aria-hidden', 'true');
+      activeSlide = (index + heroSlides.length) % heroSlides.length;
+      heroSlides[activeSlide].classList.add('is-active');
+      heroSlides[activeSlide].removeAttribute('aria-hidden');
+      heroSlideCount.textContent = `${String(activeSlide + 1).padStart(2, '0')} / ${String(heroSlides.length).padStart(2, '0')}`;
+    };
+    const updateSlideTimer = () => {
+      window.clearInterval(slideTimer);
+      slideTimer = isPlaying ? window.setInterval(() => showSlide(activeSlide + 1), 3000) : null;
+      heroSlideToggle.setAttribute('aria-label', isPlaying ? 'Tạm dừng trình chiếu' : 'Phát trình chiếu');
+      heroSlideToggle.textContent = isPlaying ? 'Ⅱ' : '▶';
+    };
+    heroSlidePrevious.addEventListener('click', () => {
+      showSlide(activeSlide - 1);
+      updateSlideTimer();
+    });
+    heroSlideNext.addEventListener('click', () => {
+      showSlide(activeSlide + 1);
+      updateSlideTimer();
+    });
+    heroSlideToggle.addEventListener('click', () => {
+      isPlaying = !isPlaying;
+      updateSlideTimer();
+    });
+    updateSlideTimer();
+  }
 
   const catalog = window.VENUS_CATALOG;
   const productCards = [];

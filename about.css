@@ -2,6 +2,8 @@
 .about-header{display:flex;min-height:74px;justify-content:space-between;align-items:center;gap:28px;padding:14px 5.2vw;border-bottom:1px solid rgba(255,255,255,.14)}
 .about-brand,.about-footer-brand{font-family:var(--serif);font-size:22px;letter-spacing:.2em}
 .about-brand span,.about-footer-brand span{color:#c5a059}
+.about-brand .brand-logo,.about-footer-brand .brand-logo{display:block;width:auto;height:48px;object-fit:contain}
+.about-footer-brand .brand-logo{height:54px}
 .about-header nav{display:flex;flex-wrap:wrap;gap:clamp(16px,2.4vw,36px);align-items:center}
 .about-header nav a,.about-footer>a:not(.about-footer-brand){color:#c9c5be;font-size:9px;letter-spacing:.12em;text-transform:uppercase;transition:color .2s}
 .about-header nav .account-header-link,.about-header nav .cart-header-link{color:#c9c5be}

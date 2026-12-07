@@ -23,30 +23,38 @@
       </button>
       <nav class="primary-nav nav-left" aria-label="Điều hướng chính">
         <a class="nav-link" href="catalog.html">Products</a>
+        <a class="nav-link" href="offers.html">Ưu đãi</a>
         <a class="nav-link" href="contact.html">Liên hệ</a>
         <a class="nav-link" href="projects.html">Không gian</a>
         <a class="nav-link" href="about.html">About us</a>
       </nav>
-      <a class="brand" href="#top" aria-label="VENUS — về đầu trang">VENUS<span class="brand-period">.</span></a>
+      <a class="brand" href="#top" aria-label="VENUS — về đầu trang"><img class="brand-logo" src="images/logo-light.png" width="1268" height="870" alt="VENUS"></a>
       <nav class="primary-nav nav-right" aria-label="Thông tin VENUS">
         <a class="nav-link" href="designs.html">Designer</a>
         <a class="header-search" href="catalog.html" aria-label="Tìm kiếm sản phẩm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"></circle><path d="m15.5 15.5 4.2 4.2"></path></svg></a>
       </nav>
     </div>
     <nav class="mobile-navigation" id="mobile-navigation" aria-label="Điều hướng di động" aria-hidden="true">
-      <a href="catalog.html">Products</a><a href="projects.html">Không gian</a><a href="about.html">About us</a><a href="designs.html">Designer</a><a href="contact.html">Liên hệ</a>
+      <a href="catalog.html">Products</a><a href="offers.html">Ưu đãi</a><a href="projects.html">Không gian</a><a href="about.html">About us</a><a href="designs.html">Designer</a><a href="contact.html">Liên hệ</a>
     </nav>
   </header>
   <main id="main">
     <section class="hero" aria-label="VENUS collections">
-      <img class="hero-image" src="images/optimized/hero-banner.jpg" alt="Không gian nội thất VENUS với ánh sáng ấm và thiết kế tinh tế">
+      <img class="hero-image is-active" src="images/optimized/Hero_Banner_1.jpg" width="2400" height="813" alt="Không gian nội thất VENUS với ánh sáng ấm và thiết kế tinh tế" fetchpriority="high" decoding="async">
+      <img class="hero-image" src="images/optimized/Hero_Banner_2.jpg" width="2400" height="813" alt="Không gian nội thất VENUS với ánh sáng ấm và thiết kế tinh tế" aria-hidden="true" decoding="async">
+      <img class="hero-image" src="images/optimized/Hero_Banner_3.jpg" width="2400" height="813" alt="Không gian nội thất VENUS với ánh sáng ấm và thiết kế tinh tế" aria-hidden="true" decoding="async">
       <div class="hero-shade"></div>
-      <div class="hero-copy">
-        <span class="eyebrow hero-eyebrow">Sartorial creations <i aria-hidden="true">—</i> Explore VENUS collections</span>
-        <h1>Không gian<br><em>mang dấu ấn riêng.</em></h1>
-        <a class="text-link light-link" href="#rooms">Khám phá thế giới VENUS <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="hero-bottom"><span>01 / 03</span><span class="hero-caption">A considered way of living</span><a href="#rooms" aria-label="Cuộn xuống">SCROLL TO DISCOVER <span aria-hidden="true">↓</span></a></div>
+      <div class="hero-bottom"><div class="hero-slide-controls" role="group" aria-label="Điều khiển ảnh trình chiếu"><button class="hero-slide-previous" type="button" aria-label="Ảnh trước">←</button><span class="hero-slide-count" aria-hidden="true">01 / 03</span><button class="hero-slide-toggle" type="button" aria-label="Tạm dừng trình chiếu">Ⅱ</button><button class="hero-slide-next" type="button" aria-label="Ảnh tiếp theo">→</button></div><span class="hero-caption">A considered way of living</span><a href="#rooms" aria-label="Cuộn xuống">SCROLL TO DISCOVER <span aria-hidden="true">↓</span></a></div>
+    </section>
+
+    <section class="hero-intro section-pad" aria-label="Giới thiệu VENUS">
+      <span class="eyebrow hero-intro-eyebrow">Sartorial creations <i aria-hidden="true">—</i> Explore VENUS collections</span>
+      <h1>Không gian<br><em>mang dấu ấn riêng.</em></h1>
+      <video class="hero-intro-video" autoplay muted loop controls playsinline poster="images/optimized/Hero_Banner_1.jpg" aria-label="Video giới thiệu website VENUS">
+        <source src="video/video%20gi%E1%BB%9Bi%20thi%E1%BB%87u.mp4" type="video/mp4">
+        Trình duyệt của bạn không hỗ trợ phát video.
+      </video>
+      <a class="text-link dark-link" href="#rooms">Khám phá thế giới VENUS <span aria-hidden="true">↗</span></a>
     </section>
 
     <section class="intro section-pad" id="philosophy">
@@ -137,8 +145,8 @@
       <div class="service-card newsletter-card" id="journal"><span class="eyebrow">03 / NOTES FROM VENUS</span><h2>Newsletter</h2><p>Liên hệ VENUS để nhận câu chuyện và cảm hứng mới.</p><a class="newsletter-link" href="mailto:hoaiminh@venus.vn?subject=Đăng%20ký%20nhận%20tin%20VENUS">Đăng ký qua email <span aria-hidden="true">↗</span></a></div>
     </div>
     <div class="footer-main">
-      <div class="footer-brand-block"><a class="footer-brand" href="index.html">VENUS<span>.</span></a><p>Sartorial creations for living.</p><a href="mailto:hoaiminh@venus.vn">Liên hệ qua email ↗</a></div>
-      <div class="footer-column"><span class="eyebrow">EXPLORE</span><a href="catalog.html">Products</a><a href="shop-by-room.html?room=living">Phòng khách</a><a href="shop-by-room.html?room=dining">Phòng ăn</a><a href="shop-by-room.html?room=bedroom">Phòng ngủ</a></div>
+      <div class="footer-brand-block"><a class="footer-brand" href="index.html"><img class="brand-logo" src="images/logo-light.png" width="1268" height="870" alt="VENUS"></a><p>Sartorial creations for living.</p><a href="mailto:hoaiminh@venus.vn">Liên hệ qua email ↗</a></div>
+      <div class="footer-column"><span class="eyebrow">EXPLORE</span><a href="catalog.html">Products</a><a href="offers.html">Ưu đãi</a><a href="shop-by-room.html?room=living">Phòng khách</a><a href="shop-by-room.html?room=dining">Phòng ăn</a><a href="shop-by-room.html?room=bedroom">Phòng ngủ</a></div>
       <div class="footer-column"><span class="eyebrow">DISCOVER</span><a href="contact.html">Liên hệ & showroom</a><a href="designs.html">Designers</a><a href="projects.html">Không gian cảm hứng</a><a href="support.html">Hỗ trợ & chính sách</a></div>
       <div class="footer-column"><span class="eyebrow">FOLLOW THE DETAILS</span><p>Ho Chi Minh City<br>Vietnam</p><a href="mailto:hoaiminh@venus.vn">hoaiminh@venus.vn</a></div>
     </div>
